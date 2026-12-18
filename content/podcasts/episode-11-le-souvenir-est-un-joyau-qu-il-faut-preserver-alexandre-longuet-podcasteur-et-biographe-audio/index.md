@@ -29,6 +29,7 @@ explicit: false
 block: false
 platforms:
   youtube: ""
+  spotify: https://open.spotify.com/episode/7vQY6DZKYbv1pVvLp46fLD?si=Cs-79R36RmCG3ILQ8wizSQ
 youtube_video_url_01: https://www.youtube.com/watch?v=XW549tDlnQ4&t=1s
 ---
 Alexandre Longuet est connu à Amiens comme le producteur du podcast[ “Ils sont Amiens”](https://www.ilssontamiens.com/). Depuis près de 5 ans, il donne la parole, écoute la vie des autres, transmet les histoires de celles et ceux qui font briller cette ville qu’il aime tant. 
