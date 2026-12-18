@@ -12,7 +12,7 @@ is_episode: true
 title: "Episode 11: “Le souvenir est un joyau qu’il faut préserver”: Alexandre
   Longuet podcasteur et biographe audio"
 date: 2026-12-18
-draft: true
+draft: false
 season: 1
 episode_number: 11
 episode_type: full
